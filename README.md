@@ -26,3 +26,6 @@ Open to collaboration on web/desktop apps, or open-source contributions.
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Piotriox&icon=0&color=0)](https://visitcount.itsvg.in)
+
+
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Piotriox/badge.svg)](https://hub.xerj.org/contributors/Piotriox)
