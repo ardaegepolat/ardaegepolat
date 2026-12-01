@@ -1,4 +1,4 @@
-## Hello, I am Piotriox
+## Hello, I am Arda
 
 I love Web, App Development and Low Level
  
@@ -20,12 +20,12 @@ Open to collaboration on web/desktop apps, or open-source contributions.
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Piotriox) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/Piotriox) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Piotriox) 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Piotriox&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Piotriox&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Piotriox&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=ardaegepolat&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=ardaegepolat&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ardaegepolat&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Piotriox&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=ardaegepolat&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Piotriox/badge.svg)](https://hub.xerj.org/contributors/Piotriox)
