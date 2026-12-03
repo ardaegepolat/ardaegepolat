@@ -7,9 +7,7 @@ I love Web, App Development and Low Level
 
 Lakeban (Social Media Platform – Co-Founder) — My first full web project, built with Vanilla HTML, CSS, and JavaScript. Served as Project Manager and Lead & Sole Frontend Developer. From launch through October 2025 (when the platform naturally concluded), I drove frontend development, coordinated cross-functional tasks, managed timelines, handled video editing, social media strategy, and marketing efforts. Helped grow the user base from initial users to 300 active users.
 
-Kria Programming Language — A high-performance scripting language developed in Rust. It aims to combine low-level execution speed with a clean and developer-friendly syntax. Features a custom flat bytecode VM with combined instructions for optimal performance. Currently in active development.
-
-Forkit Browser — Has its own browser engine, written on rust
+Kria Programming Language — A high-performance scripting language developed in Rust. It aims to combine low-level execution speed with a clean and developer-friendly syntax. Features a Register-Based VM and LLVM JIT. Currently in active development.
 
 
 Open to collaboration on web/desktop apps, or open-source contributions.
